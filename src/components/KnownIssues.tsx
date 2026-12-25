@@ -12,12 +12,13 @@ export function KnownIssues() {
           don't filter. Charts, images, comments and conditional formatting are listed in the viewer's "not shown" notice.
         </li>
         <li>
-          The manual screen-reader passes (NVDA, VoiceOver, TalkBack, JAWS) were not done for 1.0.0 and are still open. axe and an
+          The manual screen-reader passes (NVDA, VoiceOver, TalkBack, JAWS) were not done for 1.0 and are still open. axe and an
           automated check of the browser's accessibility tree run in the library's CI.
         </li>
         <li>
-          Changed in this version: the first stable release. It requires javascript-excel <code>^2.0.0</code>, the engine's stable
-          release. No API changes since 1.0.0-beta.0.
+          Changed in this version (1.0.1): it requires javascript-excel <code>^2.7.1</code>, so a small file whose shared formula is
+          taken by many cells is refused instead of filling memory, and files linking to targets outside the package say so in the
+          "not shown" notice. No API changes.
         </li>
       </ul>
       <p className="mt-2">
