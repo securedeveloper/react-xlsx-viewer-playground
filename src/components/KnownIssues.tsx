@@ -16,9 +16,8 @@ export function KnownIssues() {
           automated check of the browser's accessibility tree run in the library's CI.
         </li>
         <li>
-          Changed in this version (1.0.1): it requires javascript-excel <code>^2.7.1</code>, so a small file whose shared formula is
-          taken by many cells is refused instead of filling memory, and files linking to targets outside the package say so in the
-          "not shown" notice. No API changes.
+          Changed in this version (1.0.2): read limits now apply to CSV and TSV files too, a shared worker is used through one
+          client (it requires javascript-excel <code>^2.7.3</code>), and dates in CSV files show as dates. No API changes.
         </li>
       </ul>
       <p className="mt-2">
